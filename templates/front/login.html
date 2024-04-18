@@ -1,0 +1,77 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="utf-8" />
+	<title>Trailer Ads Login</title>
+	<meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" name="viewport" />
+	<meta content="" name="Login to your trailer advertising portal to access your account." />
+	<meta content="" name="Trailer Advertising" />
+
+  <!-- ================== BEGIN core-css ================== -->
+	<link href="{% static 'dashboard/css/vendor.min.css' %}" rel="stylesheet" />
+	<link href="{% static 'dashboard/css/app.min.css" rel="stylesheet' %}" />
+	<!-- ================== END core-css ================== -->
+
+</head>
+<body class='pace-top'>
+
+
+	<!-- BEGIN #app -->
+	<div id="app" class="app">
+		<!-- BEGIN login -->
+		<div class="login login-v1">
+			<!-- BEGIN login-container -->
+			<div class="login-container">
+				<!-- BEGIN login-header -->
+				<div class="login-header text-center">
+					<div class="brand">
+						<div >
+							<span class="logo">
+								<img height="140" src="{% static 'front/img/trailer_advertising_logo.png' %}" alt="Trailer Advertising Logo">
+							</span>
+              <br>
+              <b class="me-1">Customer Login Portal</b>
+						</div>
+            <br>
+						<p class="lead">Log in to your <strong>Trailer Advertising Account.</strong> IF you do not have an account, start
+               <a href="#">here to order a trailer.</a></p>
+					</div>
+				</div>
+				<!-- END login-header -->
+
+				<!-- BEGIN login-body -->
+				<div class="login-body">
+					<!-- BEGIN login-content -->
+					<div class="login-content fs-13px">
+						<form action="index.html" method="GET">
+							<div class="form-floating mb-20px">
+								<input type="email" class="form-control fs-13px h-45px" id="emailAddress" placeholder="Email Address" />
+								<label for="emailAddress" class="d-flex align-items-center">Email Address</label>
+							</div>
+							<div class="login-buttons">
+								<button type="submit" class="btn btn-theme h-45px d-block w-100 btn-lg">Sign me in</button>
+							</div>
+						</form>
+					</div>
+					<!-- END login-content -->
+				</div>
+				<!-- END login-body -->
+			</div>
+			<!-- END login-container -->
+		</div>
+		<!-- END login -->
+
+
+		<!-- BEGIN scroll-top-btn -->
+		<a href="javascript:;" class="btn btn-icon btn-circle btn-theme btn-scroll-to-top" data-toggle="scroll-to-top"><i class="fa fa-angle-up"></i></a>
+		<!-- END scroll-top-btn -->
+	</div>
+	<!-- END #app -->
+
+  <!-- ================== BEGIN core-js ================== -->
+	<script src="{% static 'dashboard/js/vendor.min.js' %}"></script>
+	<script src="{% static 'dashboard/js/app.min.js' %}"></script>
+	<!-- ================== END core-js ================== -->
+</body>
+</html>

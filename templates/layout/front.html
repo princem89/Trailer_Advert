@@ -1,0 +1,107 @@
+{% load static %}
+
+<!DOCTYPE html>
+<!-- <html data-bs-theme="dark" lang="en"> -->
+<html lang="en">
+<head>
+	<meta charset="utf-8" />
+  {% block title %}
+  {% endblock %}
+	<meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" name="viewport" />
+	<meta content="" name="Trailer Advertising South Africa - Rent or Buy a trailer, hassle free" />
+	<meta content="" name="Trailer Advertising" />
+
+	<!-- Favicon -->
+  <link rel="icon" type="image/*" href="{% static 'front/img/trailer_favicon.png' %}" />
+
+	<!-- ================== BEGIN core-css ================== -->
+	<link href="https://fonts.googleapis.com/css?family=Open+Sans:300,400,600,700" rel="stylesheet" />
+	<link href="{% static 'front/css/vendor.min.css' %}" rel="stylesheet" />
+	<link href="{% static 'front/css/app.min.css' %}" rel="stylesheet" />
+	<!-- ================== END core-css ================== -->
+	<style >
+	  p {
+	    font-size: 18px;
+	    line-height: 26px;
+	  }
+	</style>
+  {% block css %}
+  {% endblock %}
+</head>
+<body class='page-navbar-fixed-top-sm theme-blue'>
+	<!-- begin #page-container -->
+	<div id="page-container" class="fade">
+		<!-- begin #header -->
+		<div id="header" class="header navbar navbar-default navbar-fixed-top navbar-expand-lg">
+			<!-- begin container -->
+			<div class="container">
+				<!-- begin navbar-brand -->
+				<a href="{% url 'home' %}" class="navbar-brand">
+					<img src="{% static 'front/img/trailer_advertising_long.png' %}" alt="Trailer Advertising Logo">
+				</a>
+				<!-- end navbar-brand -->
+				<!-- begin navbar-toggle -->
+				<button type="button" class="navbar-toggle collapsed" data-bs-toggle="collapse" data-bs-target="#header-navbar">
+					<span class="icon-bar"></span>
+					<span class="icon-bar"></span>
+					<span class="icon-bar"></span>
+				</button>
+				<!-- end navbar-header -->
+				<!-- begin navbar-collapse -->
+				<div class="collapse navbar-collapse" id="header-navbar">
+					<ul class="nav navbar-nav navbar-end">
+						<li class="nav-item"><a class="nav-link" href="#about" data-click="scroll-to-target">TRAILERS</a></li>
+						<li class="nav-item"><a class="nav-link" href="#work" data-click="scroll-to-target">GALLERY</a></li>
+						<li class="nav-item"><a class="nav-link" href="#client" data-click="scroll-to-target">TESTIMONIALS</a></li>
+						<li class="nav-item"><a class="nav-link" href="#pricing" data-click="scroll-to-target">PRICING</a></li>
+						<li class="nav-item"><a class="nav-link" href="#" data-click="scroll-to-target">ORDER NOW</a></li>
+					</ul>
+					<div class="header-btn">
+					  <a href="#" class="btn btn-primary btn-theme fw-bold rounded-pill m-3">Order Now <i class="fa fa-arrow-right ms-1 opacity-5"></i></a>
+				  </div>
+				</div>
+				<!-- end navbar-collapse -->
+			</div>
+			<!-- end container -->
+		</div>
+		<!-- end #header -->
+
+
+
+    {% block body %}
+    {% endblock %}
+
+
+
+		<!-- begin #footer -->
+		<div id="footer" class="footer">
+			<div class="container">
+				<div class="footer-brand">
+					<img src="{% static 'front/img/trailer_advertising_logo_white.png' %}" height="100" alt="Trailer Advertising Logo">
+				</div>
+				<p>
+					Transforming the streets into a canvas for your brand, Trailer Advertising redefines outdoor advertising by taking your message to the roads, reaching audiences far and wide. With us, your advertising journey transcends traditional boundaries, ensuring your brand not only gets noticed but also remembered. We turn every corner and every traffic stop into an opportunity for your brand to shine, ensuring that your message travels the distance and connects with your audience in the most dynamic way possible.
+				</p>
+				<p class="social-list">
+					<a href="#"><i class="fab fa-facebook-f fa-fw"></i></a>
+					<a href="#"><i class="fab fa-instagram fa-fw"></i></a>
+					<a href="#"><i class="fab fa-twitter fa-fw"></i></a>
+				</p>
+				<p class="lead">
+					Powered by <a href="https://tati.digital">Tati Digital</a>
+				</p>
+			</div>
+		</div>
+		<!-- end #footer -->
+	</div>
+	<!-- end #page-container -->
+
+<!-- ================== BEGIN BASE JS ================== -->
+	<script src="{% static 'front/js/vendor.min.js' %}"></script>
+	<script src="{% static 'front/js/app.min.js' %}"></script>
+
+  {% block scripts %}
+  {% endblock %}
+
+</body>
+</html>
