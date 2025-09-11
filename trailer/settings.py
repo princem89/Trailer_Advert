@@ -25,9 +25,9 @@ SECRET_KEY = 'jdlhjs#$R%^&uyhgffvdfjgdlhvfER$%^&*6utyhmgvlohbdfsveiyqhojdkacfWE#
 # SECURITY WARNING: don't run with debug turned on in production!
 DEBUG = True
 
-ALLOWED_HOSTS = ['127.0.0.1', 'localhost', '41.76.110.177', '0.0.0.0', 'trailer-advertising.co.za']
+ALLOWED_HOSTS = ['localhost', '41.76.110.177', '0.0.0.0', 'trailer-advertising.co.za', 'www.trailer-advertising.co.za']
 # WEBSITE_DOMAIN = 'https://business-plan.ai'
-WEBSITE_DOMAIN = 'http://41.76.110.177:8116'
+WEBSITE_DOMAIN = 'https://trailer-advertising.co.za/'
 
 
 # Application definition
@@ -44,6 +44,7 @@ INSTALLED_APPS = [
     'front',
     ## Third Party Apps
     'crispy_forms',
+    'paystack',
 ]
 
 MIDDLEWARE = [
@@ -148,19 +149,42 @@ EMAIL_BACKEND = 'django.core.mail.backends.smtp.EmailBackend'
 EMAIL_HOST = 'cp51.domains.co.za'
 EMAIL_PORT = 587
 EMAIL_USE_TLS = True
-EMAIL_HOST_USER = 'hello@mobile-gpt.io'
-EMAIL_HOST_PASSWORD = 'BUmbr3llas01'
-DEFAULT_FROM_EMAIL = 'hello@mobile-gpt.io'
+EMAIL_HOST_USER = 'advert@trailer-advertising.co.za'
+EMAIL_HOST_PASSWORD = '*##*Px731'
+DEFAULT_FROM_EMAIL = 'advert@trailer-advertising.co.za'
+ADMIN_EMAIL = 'advert@trailer-advertising.co.za'
 
 
+#PAYFAST Details
+SANDBOX_MODE = True  # Set to True for testing
+PAYFAST_MERCHANT_ID = '10033717'
+PAYFAST_MERCHANT_KEY = 'trszawema9uvy'
+PAYFAST_PASSPHRASE = 'p58W-O3sC-Whiu-fi3t-rl90-njvj'
+PAYFAST_RETURN_URL = 'http://41.76.110.177:8116/success/'
+PAYFAST_CANCEL_URL = 'http://41.76.110.177:8116/cancel/'
+PAYFAST_NOTIFY_URL = 'http://41.76.110.177:8116/notify/'
+PAYFAST_URL = 'https://sandbox.payfast.co.za/eng/process'
 
 
+#Paystack Payment Details
+PAYSTACK_SECRET_KEY = 'sk_test_eea0ad257d9985120f0175c8d48fd4b50416dd47'
+PAYSTACK_PUBLIC_KEY = 'pk_test_9bde1c2c5dbc62a142488fac99450b37eb655350'
 
 
+#PAYSTACK PLANS
+PLANA = 'PLN_3zjc6s82lwq0gqm'  #3 months plan
+PLANB = 'PLN_ylugfcpscx37tnc'  #6 months plan
+PLANC = 'PLN_2elreey3ww7hp1n'  #12 months plan
+TRANSACTION_URL = "https://api.paystack.co/transaction/initialize"
+SUBSCRIPTION_URL = "https://api.paystack.co/subscription"
+CHARGE_URL = 'https://api.paystack.co/transaction/charge_authorization'
+CALLBACK_URL = 'https://trailer-advertising/success/'
 
 
-
-
+ONCE_OFF_AMT = '49000.00'
+THREE_MONTH_AMT = '8499.00'
+SIX_MONTH_AMT = '7499.00'
+TWELVE_MONTH_AMT = '6499.00'
 
 
 
